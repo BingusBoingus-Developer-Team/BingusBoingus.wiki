@@ -1,11 +1,14 @@
-BingusBoingus Discord Bot 🤖
-Overview
+## BingusBoingus Discord Bot 🤖
+
+## Overview
+
 BingusBoingus is a Discord bot designed to add fun and utility to your Discord server. The bot is capable of handling slash commands and autoresponses to enhance the user experience.
 
-Version 1.0.0 Features 🎉
-Slash Commands
-Autoresponses
-Slash Commands 🗡️
+## Version 1.0.0 Features 🎉
+- Slash Commands
+- Autoresponses
+- Slash Commands 🗡️
+
 The following slash commands are available:
 
 /bug 🐛
