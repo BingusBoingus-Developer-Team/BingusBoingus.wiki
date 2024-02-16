@@ -4,8 +4,24 @@
 
 BingusBoingus is a Discord bot designed to add fun and utility to your Discord server. The bot is capable of handling slash commands and autoresponses to enhance the user experience.
 
+## Version 1.1.1 Features 🎉
+
+- Bingus is now able to save quotes thanks to a mongo database 🗡️
+
+The following slash are additionaly available since version 1.1.1:
+
+/quote 📚
+- Usage: /quote (phrase: <input>)
+
+Description: Will save a quote from you with a username and Timestamp.
+
+/randomquote 🎲
+- Usage: /randomquote
+
+Description: Will get a random quote from the database and post it into the channel.
+
+
 ## Version 1.0.0 Features 🎉
-- Slash Commands
 - Autoresponses
 - Slash Commands 🗡️
 
