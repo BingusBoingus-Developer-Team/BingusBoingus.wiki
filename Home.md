@@ -4,6 +4,16 @@
 
 BingusBoingus is a Discord bot designed to add fun and utility to your Discord server. The bot is capable of handling slash commands and autoresponses to enhance the user experience.
 
+## Version 1.2.0 Features 🎉
+
+- Bingus is now able to create a poll. Bingus will save upvotes/downvotes count and userIds. no User data other than the id is stored. We do not know 
+  which User the id belongs to!
+
+/poll ☝️👇
+- Usage: /poll (topic: <input>)
+
+Description: Will save a quote from you with a username and Timestamp.
+
 ## Version 1.1.1 Features 🎉
 
 - Bingus is now able to save quotes thanks to a mongo database 🗡️
