@@ -12,7 +12,7 @@ BingusBoingus is a Discord bot designed to add fun and utility to your Discord s
 /poll ☝️👇
 - Usage: /poll (topic: <input>)
 
-Description: Will save a quote from you with a username and Timestamp.
+Description: Will create a poll about the topic which users can interact with. The poll can only be closed by its creator.
 
 ## Version 1.1.1 Features 🎉
 
