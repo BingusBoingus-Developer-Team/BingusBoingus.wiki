@@ -6,8 +6,8 @@ BingusBoingus is a Discord bot designed to add fun and utility to your Discord s
 
 ## Version 1.2.0 Features 🎉
 
-- Bingus is now able to create a poll. Bingus will save upvotes/downvotes count and userIds. no User data other than the id is stored. We do not know 
-  which User the id belongs to!
+- Bingus is now able to create a poll. Bingus will save upvotes/downvotes count and userIds of voting users and the creator of the poll. No user data other than the id is stored. We do not know 
+  which user the id belongs to. We do not share which users voted or what they voted for!
 
 /poll ☝️👇
 - Usage: /poll (topic: <input>)
