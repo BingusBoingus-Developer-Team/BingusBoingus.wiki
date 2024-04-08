@@ -8,7 +8,7 @@ BingusBoingus is a Discord bot designed to add fun and utility to your Discord s
 
 - Users are now able to save their birthday to get a server-wide shoutout out from bingus on their special day. This shoutout can easily be deactivated or activated again for any User themselves. To save your date of birth use:
 
-/addbirthday ☝️👇
+/addbirthday 🎂
 - Usage: `/addbirthday (day: <number-input>, month: <number-input>, year: <number-input>)`
 
 Description: Will save the users date of birth.
