@@ -88,7 +88,6 @@ Description: Shares a funny GIF of swag.
 ## Autoresponses 📝
 BingusBoingus also automatically responds to certain messages using regex. The autoresponses trigger when the bot detects the following:
 
-- Messages containing "wag1" 🐶
 - Messages with 150 characters or more 📄
 - Messages containing links starting with "https://" 🔗
-- Messages mentioning any of the following keywords: "wadim", "digga", "alina", "monke", "hego", "bingus", "spoingus" 🗣️
+- Messages mentioning any of the following keywords: "wag1", "wadim", "digga", "alina", "monke", "hego", "bingus", "spoingus" 🗣️
