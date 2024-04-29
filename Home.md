@@ -91,3 +91,6 @@ BingusBoingus also automatically responds to certain messages using regex. The a
 - Messages with 150 characters or more 📄
 - Messages containing links starting with "https://" 🔗
 - Messages mentioning any of the following keywords: "wag1", "wadim", "digga", "alina", "monke", "hego", "bingus", "spoingus" 🗣️
+
+## Scheduled Tasks
+Since v1.7.0 BingusBoingus will send a special message on the first day of each month.
