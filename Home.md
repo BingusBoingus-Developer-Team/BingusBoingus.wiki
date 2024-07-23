@@ -4,18 +4,33 @@
 
 BingusBoingus is a Discord bot designed to add fun and utility to your Discord server. The bot is capable of handling slash commands and autoresponses to enhance the user experience.
 
+## Version 1.9.0 finally Introduces Access-Permissions!!
+
+- Users now need to have certain roles to access different commands! Required roles are listed with command desciption in the Wiki!
+
+
+Accesspermissions:
+* member -> everyone
+* vip -> logia members
+* developer -> developers and project contributors.
+
+Read more about commands below;
+
 ## Version 1.6.0 Features 🎉
 
 - Users are now able to save their birthday to get a server-wide shoutout out from bingus on their special day. This shoutout can easily be deactivated or activated again for any User themselves. To save your date of birth use:
 
 /addbirthday 🎂
 - Usage: `/addbirthday (day: <number-input>, month: <number-input>, year: <number-input>)`
+- Accesslevel: `everyone`
 
 Description: Will save the users date of birth.
 
 - to enable or disable the shoutout use one of the two commands respectively:
 
 `/deactivate-birthday-shoutout` or `/activate-birthday-shoutout`
+
+- Accesslevels: `everyone`
 
 ## Version 1.2.0 Features 🎉
 
@@ -24,6 +39,7 @@ Description: Will save the users date of birth.
 
 /poll ☝️👇
 - Usage: `/poll (topic: <input>)`
+- Accesslevel: `everyone`
 
 Description: Will create a poll about the topic which users can interact with. The poll can only be closed by its creator.
 
@@ -35,11 +51,13 @@ The following slash are additionaly available since version 1.1.1:
 
 /quote 📚
 - Usage: `/quote (phrase: <input>)`
+- Accesslevel: `vip (Logia)`
 
 Description: Will save a quote from you with a username and Timestamp.
 
 /randomquote 🎲
 - Usage: `/randomquote`
+- Accesslevel: `everyone`
 
 Description: Will get a random quote from the database and post it into the channel.
 
@@ -52,36 +70,43 @@ The following slash commands are available:
 
 /bug 🐛
 - Usage: `/bug`
+- Accesslevel: `everyone`
 
 Description: Provides a link to report a bug.
 
 /cbd 📜
 - Usage: `/cbd`
+- Accesslevel: `vip (Logia)`
 
 Description: Retrieves a verse from lucio101.
 
 /coinflip 💰
 - Usage: `/coinflip`
+- Accesslevel: `everyone`
 
 Description: Allows the bot to throw a coin for you.
 
 /gold 🏆
 - Usage: `/gold`
+- Accesslevel: `vip (Logia)`
 
 Description: Fetches a verse from a friend.
 
 /hello 👋
 - Usage: `/hello`
+- Accesslevel: `developer`
 
 Description: Displays a "hello world" message. (Currently not in use)
 
 /ping 🏓
 - Usage: `/ping`
+- Accesslevel: `developer`
 
 Description: Provides a funny response. (Currently not in use)
 
 /reported 📢
 - Usage: `/reported`
+- Accesslevel: `everyone`
 
 Description: Shares a funny GIF of swag.
 
