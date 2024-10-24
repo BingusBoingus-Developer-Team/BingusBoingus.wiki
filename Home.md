@@ -4,9 +4,10 @@
 
 BingusBoingus is a Discord bot designed to add fun and utility to your Discord server. The bot is capable of handling slash commands and autoresponses to enhance the user experience.
 
-## Version 1.9.0 finally Introduces Access-Permissions!!
+~~## Version 1.9.0 finally Introduces Access-Permissions!!~~
 
-- Users now need to have certain roles to access different commands! Required roles are listed with command desciption in the Wiki!
+~~- Users now need to have certain roles to access different commands! Required roles are listed with command desciption in the Wiki!~~
+`deavtivated again in 1.9.3 for all commands except dev-commands`
 
 
 Accesspermissions:
@@ -119,3 +120,6 @@ BingusBoingus also automatically responds to certain messages using regex. The a
 
 ## Scheduled Tasks
 Since v1.7.0 BingusBoingus will send a special message on the first day of each month.
+
+## RESTful API
+Since v1.8.0 BingusBoingus has a REST API, get into contact with us if you are interested in using it.
