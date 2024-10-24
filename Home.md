@@ -2,7 +2,7 @@
 
 ## Overview
 
-BingusBoingus is a Discord bot designed to add fun and utility to your Discord server. The bot is capable of handling slash commands and autoresponses to enhance the user experience.
+BingusBoingus is a Discord bot designed to add fun and utility to your Discord server. The bot is capable of handling slash commands and autoresponses to enhance the user experience. The also has some scheduled daily tasks (birthday shoutouts and the wake-up-task mentioned [here](#scheduled-tasks))
 
 ~~## Version 1.9.0 finally Introduces Access-Permissions!!~~
 
@@ -120,6 +120,11 @@ BingusBoingus also automatically responds to certain messages using regex. The a
 
 ## Scheduled Tasks
 Since v1.7.0 BingusBoingus will send a special message on the first day of each month.
+
+spoiler alert....
+<p align="center">
+<img src="https://raw.githubusercontent.com/Blvckleg/BingusBoingus/master/src/assets/wakeup.gif" alt="gif"> 
+</p>
 
 ## RESTful API
 Since v1.8.0 BingusBoingus has a REST API, get into contact with us if you are interested in using it.
