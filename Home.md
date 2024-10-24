@@ -4,6 +4,26 @@
 
 BingusBoingus is a Discord bot designed to add fun and utility to your Discord server. The bot is capable of handling slash commands and autoresponses to enhance the user experience. The also has some scheduled daily tasks (birthday shoutouts and the wake-up-task mentioned [here](#scheduled-tasks))
 
+
+## Starting with Release 2.0.0 BingusBoingus now officially supports all Discord servers!
+
+Data has been restructured to scale with multiple servers. Commands now get registered on all servers.
+
+For the scheduled Tasks, like the birthday shoutout functionality and the 'wake up' at the first each month, you will need to configure a text channel bingus will post to! This is done via the command described below!
+
+## Version 2.0.0 Features 🎉
+
+- Support for all Server!!:
+
+/configure🎂
+- Usage: `/configure (channelid: <string-input>)`
+- Accesslevel: `everyone`
+
+Description: This will save the text channel where bingus will create the monthly/daily messages like birthday shoutouts etc.
+
+**to get the channel-ID of a discord text-channel in your server, right click the text channel and select `copy channel-ID`**
+
+
 ~~## Version 1.9.0 finally Introduces Access-Permissions!!~~
 
 ~~- Users now need to have certain roles to access different commands! Required roles are listed with command desciption in the Wiki!~~
