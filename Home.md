@@ -64,7 +64,7 @@ Description: Will save the users date of birth.
 
 Description: Will create a poll about the topic which users can interact with. The poll can only be closed by its creator.
 
-## Version 1.1.1 Features 🎉
+## Version 1.1.0 Features 🎉
 
 - Bingus is now able to save quotes thanks to a mongo database 🗡️
 
